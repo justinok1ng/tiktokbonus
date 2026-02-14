@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --animate-spin-slow: spin 3s linear infinite;
+}
+
+:root {
+  /* TikTok Official CSS Variables provided by user */
+  --ui-text-1: rgba(0, 0, 0, 1);
+  --ui-text-2: rgba(0, 0, 0, 0.65);
+  --ui-text-3: rgba(0, 0, 0, 0.48);
+  --ui-text-primary-display: rgba(254, 44, 85, 1);
+  --ui-page-grouped-2: rgba(255, 255, 255, 1);
+  --ui-shape-primary: rgba(254, 44, 85, 1);
+  --tux-fontWeightBold: 700;
+  --tux-fontWeightSemibold: 500;
+  --tux-fontWeightRegular: 400;
+
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(8px, -12px);
+  }
+
+  50% {
+    transform: translate(-6px, -20px);
+  }
+
+  75% {
+    transform: translate(10px, -8px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes popup {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-popup {
+  animation: popup 0.3s ease-out;
+}
+
+.prize-card {
+  background: linear-gradient(to bottom, hsl(48 100% 98%), hsl(47 100% 96%), hsl(45 100% 93%));
+}
+
+.prize-button {
+  background: linear-gradient(to right, hsl(349 88% 64%), hsl(349 84% 52%));
+  box-shadow: 0 4px 14px 0 rgba(254, 44, 85, 0.39);
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+.animate-float {
+  animation: float 10s ease-in-out infinite;
+}
